@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Streamlit specific
+.streamlit/secrets.toml
+
+# Data and databases
+data/
+db/
+*.sqlite3
+chroma.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
